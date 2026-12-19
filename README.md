@@ -41,7 +41,6 @@ The repository includes the following data files:
 ## Project Files
 
 
-
 | File | Description |
 |---|---|
 | `Power_BI_Project_IPL_Dashboard.pbix` | Power BI dashboard file |
