@@ -35,6 +35,9 @@ The repository includes the following data files:
 - Top wicket takers
 - Season-wise IPL trends
 
+## Dashboard Preview
+
+![IPL Dashboard](ipl-dashboard.png)
 ## Project Files
 
 | File | Description |
